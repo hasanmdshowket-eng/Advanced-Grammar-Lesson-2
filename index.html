@@ -1,0 +1,1568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering Advanced English Grammar: Contrast, Ellipsis & Emphasis | C1 Study Pack</title>
+    <style>
+        :root {
+            --navy: #0a1628;
+            --navy-light: #132238;
+            --gold: #c9a84c;
+            --gold-light: #e0c97f;
+            --silver: #a8b4c0;
+            --silver-light: #d0d8e0;
+            --emerald: #2d8a6e;
+            --emerald-light: #4dbd9a;
+            --cream: #faf8f3;
+            --white: #ffffff;
+            --dark: #1a1a1a;
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+            --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.12);
+            --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.16);
+            --radius-sm: 8px;
+            --radius: 14px;
+            --radius-lg: 20px;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --font-main: 'Times New Roman', 'Times', 'Georgia', serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 17px;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background: var(--cream);
+            color: var(--dark);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ── TOP NAVIGATION BAR ── */
+        .top-nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: var(--navy);
+            padding: 10px 0;
+            box-shadow: 0 2px 16px rgba(0, 0, 0, 0.3);
+        }
+        .top-nav-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 24px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .nav-logo {
+            font-size: 1.15rem;
+            font-weight: bold;
+            color: var(--gold);
+            letter-spacing: 0.5px;
+        }
+        .nav-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+            list-style: none;
+        }
+        .nav-links a {
+            color: var(--silver-light);
+            text-decoration: none;
+            font-size: 0.92rem;
+            transition: var(--transition);
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+        .nav-links a:hover {
+            color: var(--gold-light);
+            background: rgba(255, 255, 255, 0.05);
+        }
+        .nav-links .nav-cta {
+            background: var(--emerald);
+            color: #fff;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            transition: var(--transition);
+        }
+        .nav-links .nav-cta:hover {
+            background: var(--emerald-light);
+            color: #fff;
+        }
+
+        /* ── HERO SECTION ── */
+        .hero {
+            background: linear-gradient(160deg, var(--navy) 0%, #0d1f3c 40%, #132844 100%);
+            color: var(--white);
+            padding: 60px 24px 50px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -60px;
+            right: -80px;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(201, 168, 76, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -40px;
+            left: -60px;
+            width: 260px;
+            height: 260px;
+            background: radial-gradient(circle, rgba(45, 138, 110, 0.12) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .hero-inner {
+            position: relative;
+            z-index: 2;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: 18px;
+        }
+        .hero h1 {
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+            margin-bottom: 10px;
+            line-height: 1.25;
+        }
+        .hero h1 .gold-accent {
+            color: var(--gold);
+        }
+        .hero .subtitle {
+            font-size: 1.15rem;
+            color: var(--silver-light);
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        .hero-meta {
+            display: flex;
+            justify-content: center;
+            gap: 28px;
+            flex-wrap: wrap;
+            font-size: 0.9rem;
+            color: var(--silver);
+        }
+        .hero-meta span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .hero-meta .icon {
+            font-size: 1.2rem;
+        }
+
+        /* ── MAIN CONTAINER ── */
+        .main-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 32px 20px 50px;
+        }
+
+        /* ── SECTION HEADINGS ── */
+        .section-heading {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 40px 0 18px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid;
+        }
+        .section-heading.contrast {
+            border-color: var(--gold);
+        }
+        .section-heading.ellipsis {
+            border-color: var(--silver);
+        }
+        .section-heading.emphasis {
+            border-color: var(--emerald);
+        }
+        .section-heading .section-icon {
+            font-size: 2rem;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+        .section-heading.contrast .section-icon {
+            background: rgba(201, 168, 76, 0.15);
+        }
+        .section-heading.ellipsis .section-icon {
+            background: rgba(168, 180, 192, 0.2);
+        }
+        .section-heading.emphasis .section-icon {
+            background: rgba(45, 138, 110, 0.15);
+        }
+        .section-heading h2 {
+            font-size: 1.7rem;
+            letter-spacing: 0.3px;
+            color: var(--navy);
+        }
+
+        /* ── INFO CARDS ── */
+        .card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 24px 28px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+            border-left: 5px solid transparent;
+            transition: var(--transition);
+        }
+        .card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-1px);
+        }
+        .card.contrast-card {
+            border-left-color: var(--gold);
+        }
+        .card.ellipsis-card {
+            border-left-color: var(--silver);
+        }
+        .card.emphasis-card {
+            border-left-color: var(--emerald);
+        }
+        .card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: var(--navy);
+            letter-spacing: 0.3px;
+        }
+        .card p {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .card .tag {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.78rem;
+            font-weight: bold;
+            letter-spacing: 0.4px;
+            margin-right: 6px;
+            margin-bottom: 4px;
+        }
+        .tag-gold {
+            background: rgba(201, 168, 76, 0.2);
+            color: #8b6914;
+        }
+        .tag-silver {
+            background: rgba(168, 180, 192, 0.3);
+            color: #4a5568;
+        }
+        .tag-emerald {
+            background: rgba(45, 138, 110, 0.2);
+            color: #1a5c44;
+        }
+        .tag-red {
+            background: rgba(220, 60, 60, 0.12);
+            color: #a82020;
+        }
+
+        /* ── TABLES ── */
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 16px 0;
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow-sm);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            background: var(--white);
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+        }
+        table thead th {
+            background: var(--navy);
+            color: var(--gold-light);
+            padding: 14px 16px;
+            text-align: left;
+            font-weight: bold;
+            letter-spacing: 0.4px;
+            font-size: 0.9rem;
+        }
+        table tbody td {
+            padding: 12px 16px;
+            border-bottom: 1px solid #e8ecf0;
+            vertical-align: top;
+        }
+        table tbody tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        table tbody tr:hover {
+            background: #f0f4f7;
+        }
+        .highlight-cell {
+            font-weight: bold;
+            color: var(--navy);
+        }
+        .correct-ex {
+            color: #1a6b3c;
+        }
+        .incorrect-ex {
+            color: #b82020;
+            text-decoration: line-through;
+        }
+
+        /* ── VISUAL METAPHOR BOXES ── */
+        .metaphor-row {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 18px 0;
+        }
+        .metaphor-box {
+            flex: 1 1 180px;
+            text-align: center;
+            padding: 20px 14px;
+            border-radius: var(--radius);
+            background: var(--white);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+        .metaphor-box:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-3px);
+        }
+        .metaphor-box .big-icon {
+            font-size: 3rem;
+            margin-bottom: 8px;
+            display: block;
+        }
+        .metaphor-box h4 {
+            font-size: 1rem;
+            color: var(--navy);
+            margin-bottom: 4px;
+        }
+        .metaphor-box p {
+            font-size: 0.85rem;
+            color: #555;
+        }
+        .metaphor-box.gold-border {
+            border: 2px solid rgba(201, 168, 76, 0.3);
+        }
+        .metaphor-box.silver-border {
+            border: 2px solid rgba(168, 180, 192, 0.4);
+        }
+        .metaphor-box.emerald-border {
+            border: 2px solid rgba(45, 138, 110, 0.3);
+        }
+
+        /* ── CALLOUT BOXES ── */
+        .callout {
+            padding: 16px 20px;
+            border-radius: var(--radius-sm);
+            margin: 16px 0;
+            font-style: italic;
+            border-left: 4px solid;
+            background: var(--white);
+            box-shadow: var(--shadow-sm);
+        }
+        .callout.warning {
+            border-left-color: #dc3c3c;
+            background: #fff5f5;
+        }
+        .callout.tip {
+            border-left-color: var(--emerald);
+            background: #f5fdf9;
+        }
+        .callout.info {
+            border-left-color: #3b82c4;
+            background: #f5f9fd;
+        }
+        .callout strong {
+            font-style: normal;
+        }
+
+        /* ── DIVIDER ── */
+        .section-divider {
+            text-align: center;
+            margin: 40px 0;
+            position: relative;
+        }
+        .section-divider::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: #d0d5db;
+            z-index: 0;
+        }
+        .section-divider span {
+            position: relative;
+            z-index: 1;
+            background: var(--cream);
+            padding: 0 20px;
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+        }
+
+        /* ── READING PROGRESS ── */
+        .reading-progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold), var(--emerald));
+            z-index: 200;
+            transition: width 0.1s linear;
+        }
+
+        /* ── QUIZ SECTION ── */
+        .quiz-section {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 32px 28px;
+            margin-top: 40px;
+            box-shadow: var(--shadow-lg);
+            border-top: 5px solid var(--navy);
+        }
+        .quiz-section h2 {
+            text-align: center;
+            font-size: 1.8rem;
+            color: var(--navy);
+            margin-bottom: 6px;
+            letter-spacing: 0.3px;
+        }
+        .quiz-timer-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin: 16px 0 24px;
+            flex-wrap: wrap;
+        }
+        .timer-display {
+            font-size: 2.2rem;
+            font-weight: bold;
+            font-family: var(--font-main);
+            color: var(--navy);
+            background: #f0f4f7;
+            padding: 10px 22px;
+            border-radius: 30px;
+            letter-spacing: 1px;
+            min-width: 100px;
+            text-align: center;
+            transition: color 0.3s;
+        }
+        .timer-display.warning {
+            color: #c94020;
+            animation: pulse 0.8s infinite;
+        }
+        @keyframes pulse {
+            0%,
+            100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.5;
+            }
+        }
+        .quiz-progress {
+            font-size: 0.95rem;
+            color: #555;
+            font-weight: bold;
+        }
+        .question-block {
+            background: #fafbfc;
+            border-radius: var(--radius-sm);
+            padding: 20px 22px;
+            margin-bottom: 16px;
+            border: 1px solid #e8ecf0;
+            transition: var(--transition);
+        }
+        .question-block:hover {
+            border-color: #c0c8d2;
+        }
+        .question-block .q-num {
+            font-weight: bold;
+            color: var(--navy);
+            font-size: 1.05rem;
+            display: inline-block;
+            margin-right: 6px;
+        }
+        .question-block .q-text {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+        .question-block label {
+            display: block;
+            padding: 8px 12px;
+            margin: 4px 0;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 1px solid transparent;
+            font-size: 0.95rem;
+        }
+        .question-block label:hover {
+            background: #eef2f6;
+            border-color: #d0d5db;
+        }
+        .question-block input[type="radio"] {
+            margin-right: 10px;
+            accent-color: var(--navy);
+            transform: scale(1.2);
+            cursor: pointer;
+        }
+        .question-block input[type="radio"]:checked+span {
+            font-weight: bold;
+            color: var(--navy);
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            letter-spacing: 0.4px;
+            border: none;
+            transition: var(--transition);
+            font-family: var(--font-main);
+        }
+        .btn-primary {
+            background: var(--navy);
+            color: #fff;
+            box-shadow: var(--shadow-md);
+        }
+        .btn-primary:hover {
+            background: #1a3055;
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-2px);
+        }
+        .btn-download {
+            background: var(--emerald);
+            color: #fff;
+            box-shadow: var(--shadow-md);
+        }
+        .btn-download:hover {
+            background: #267a5e;
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-2px);
+        }
+        .btn-reset {
+            background: #e8ecf0;
+            color: #333;
+        }
+        .btn-reset:hover {
+            background: #d0d5db;
+        }
+        .btn-row {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        /* ── RESULTS MODAL ── */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 300;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.35s;
+        }
+        .modal-overlay.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+        .modal {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 32px 28px;
+            max-width: 600px;
+            width: 90%;
+            box-shadow: var(--shadow-lg);
+            text-align: center;
+            max-height: 85vh;
+            overflow-y: auto;
+        }
+        .modal h2 {
+            font-size: 1.6rem;
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+        .modal .score-big {
+            font-size: 4rem;
+            font-weight: bold;
+            color: var(--emerald);
+            letter-spacing: 1px;
+        }
+        .modal .score-breakdown {
+            text-align: left;
+            margin: 16px 0;
+            font-size: 0.95rem;
+        }
+        .modal .score-breakdown td {
+            padding: 6px 10px;
+        }
+        .modal .star-rating {
+            font-size: 2rem;
+            margin: 8px 0;
+        }
+
+        /* ── NAME INPUT ── */
+        .name-input-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 10px 0 16px;
+        }
+        .name-input-row input {
+            padding: 10px 16px;
+            border-radius: 20px;
+            border: 1px solid #c0c8d2;
+            font-family: var(--font-main);
+            font-size: 1rem;
+            min-width: 200px;
+            transition: var(--transition);
+        }
+        .name-input-row input:focus {
+            outline: none;
+            border-color: var(--navy);
+            box-shadow: 0 0 0 3px rgba(10, 22, 40, 0.1);
+        }
+
+        /* ── FOOTER ── */
+        .site-footer {
+            background: var(--navy);
+            color: var(--silver-light);
+            text-align: center;
+            padding: 20px;
+            font-size: 0.85rem;
+            letter-spacing: 0.3px;
+            margin-top: 40px;
+        }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero .subtitle {
+                font-size: 1rem;
+            }
+            .section-heading h2 {
+                font-size: 1.35rem;
+            }
+            .card {
+                padding: 16px 18px;
+            }
+            table {
+                font-size: 0.8rem;
+            }
+            table thead th,
+            table tbody td {
+                padding: 8px 10px;
+            }
+            .metaphor-row {
+                flex-direction: column;
+            }
+            .quiz-section {
+                padding: 20px 14px;
+            }
+            .timer-display {
+                font-size: 1.6rem;
+                padding: 8px 16px;
+            }
+            .modal .score-big {
+                font-size: 2.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Reading Progress Bar -->
+    <div class="reading-progress-bar" id="readingProgressBar"></div>
+
+    <!-- Top Navigation -->
+    <nav class="top-nav">
+        <div class="top-nav-inner">
+            <span class="nav-logo">📘 C1 Grammar Mastery</span>
+            <ul class="nav-links">
+                <li><a href="#contrast">Contrast</a></li>
+                <li><a href="#ellipsis">Ellipsis</a></li>
+                <li><a href="#emphasis">Emphasis</a></li>
+                <li><a href="#quizSection" class="nav-cta">Take Quiz ⏱️</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-inner">
+            <span class="hero-badge">📖 15‑Minute Reading Activity</span>
+            <h1>Mastering <span class="gold-accent">Advanced</span> English Grammar</h1>
+            <p class="subtitle">Contrast, Ellipsis & Emphasis — Your C1 Toolkit for Sophisticated English</p>
+            <div class="hero-meta">
+                <span><span class="icon">📚</span> Grade 8 Bilingual</span>
+                <span><span class="icon">⏳</span> Reading: ~15 min</span>
+                <span><span class="icon">📝</span> Quiz: 15 MCQs / 10 min</span>
+                <span><span class="icon">📥</span> Downloadable Report</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-container" id="readingContent">
+
+        <!-- ============ METAPHOR VISUALS ROW ============ -->
+        <div class="metaphor-row">
+            <div class="metaphor-box gold-border">
+                <span class="big-icon">⚖️</span>
+                <h4>Contrast</h4>
+                <p>The Balance Scale — weighing two opposing ideas with elegance.</p>
+            </div>
+            <div class="metaphor-box silver-border">
+                <span class="big-icon">🌉</span>
+                <h4>Ellipsis</h4>
+                <p>The Invisible Bridge — words understood without being spoken.</p>
+            </div>
+            <div class="metaphor-box emerald-border">
+                <span class="big-icon">🔦</span>
+                <h4>Emphasis</h4>
+                <p>The Spotlight — shining a light on exactly what matters most.</p>
+            </div>
+        </div>
+
+        <!-- ============ SECTION 1: CONTRASTING IDEAS ============ -->
+        <div class="section-heading contrast" id="contrast">
+            <div class="section-icon">⚖️</div>
+            <h2>1. Contrasting Ideas <span style="font-size:0.9rem;color:#8b6914;">(การแสดงความขัดแย้ง)</span></h2>
+        </div>
+
+        <div class="card contrast-card">
+            <h3>🔗 The Big Picture</h3>
+            <p>We use contrast linkers to connect two opposing ideas or to show that one fact makes the other <strong>surprising</strong>. Think of them as "but" with <em>style and precision</em>.</p>
+            <p>
+                <span class="tag tag-gold">although</span>
+                <span class="tag tag-gold">though</span>
+                <span class="tag tag-gold">even though</span>
+                <span class="tag tag-gold">despite</span>
+                <span class="tag tag-gold">in spite of</span>
+                <span class="tag tag-gold">while</span>
+                <span class="tag tag-gold">whereas</span>
+                <span class="tag tag-gold">even if</span>
+                <span class="tag tag-gold">much as</span>
+            </p>
+        </div>
+
+        <div class="card contrast-card">
+            <h3>📋 Master Structure Table</h3>
+            <p>The <strong>single most important secret</strong>: different linkers are followed by different grammatical structures. Learn the pattern, and you will never make a mistake again.</p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Linker(s)</th>
+                            <th>Followed by</th>
+                            <th>Example</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="highlight-cell">although / though / even though</td>
+                            <td><strong>subject + verb</strong> (full clause)</td>
+                            <td><em>Although she now flies down the slopes, it took her years to learn to ski well.</em></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-cell">despite / in spite of</td>
+                            <td><strong>noun / gerund (-ing) / the fact that</strong></td>
+                            <td><em>In spite of the heavy rain, the hikers continued climbing the mountain.</em></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-cell">while / whereas</td>
+                            <td><strong>subject + verb</strong> (comparing two opposite facts)</td>
+                            <td><em>Whereas Ivan is very sociable, his brother is more reserved.</em></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-cell">even if</td>
+                            <td><strong>subject + verb</strong> (= whether or not)</td>
+                            <td><em>Even if you are an expert swimmer, you should be careful at this beach.</em></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-cell">much as</td>
+                            <td><strong>subject + verb</strong> (formal; = although)</td>
+                            <td><em>Much as I'd love a holiday this year, I just can't afford it.</em></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-cell">though (at the end)</td>
+                            <td><strong>after a comma</strong> (spoken English)</td>
+                            <td><em>I didn't know anyone when I first got to uni. I soon made friends, though.</em></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="callout warning">
+            <strong>🚫 Common Mistake for Thai Speakers:</strong> In Thai, you can say "ถึงแม้ว่าฝนตก <strong>แต่</strong> เราไปเดินเขา" (using both "แม้ว่า" and "แต่"). In English, we <strong>never</strong> use "but" together with "although" or "even though."<br>
+            <span class="incorrect-ex">❌ Although it rained, but we went hiking.</span><br>
+            <span class="correct-ex">✅ Although it rained, we went hiking.</span> /
+            <span class="correct-ex">✅ It rained, but we went hiking.</span>
+        </div>
+
+        <div class="callout tip">
+            <strong>💡 Pro Tip:</strong> <em>Even though</em> is <strong>stronger</strong> than <em>although</em>. Use it when the contrast is genuinely surprising: <em>Even though my team lost, it was great to be in the stadium for the final.</em>
+        </div>
+
+        <div class="card contrast-card">
+            <h3>🌍 Real-World Applications</h3>
+            <ul>
+                <li><strong>Argumentative essays:</strong> "While some people support school uniforms, others believe they limit freedom of expression."</li>
+                <li><strong>Polite disagreements:</strong> "I understand your point, even though I don't fully agree."</li>
+                <li><strong>Talking about obstacles:</strong> "In spite of the heavy traffic, we managed to arrive on time."</li>
+                <li><strong>Sports & hobbies:</strong> "Much as I enjoy gaming, I know I need to balance it with studying."</li>
+            </ul>
+        </div>
+
+        <!-- ============ SECTION 2: ELLIPSIS ============ -->
+        <div class="section-divider"><span>◆</span></div>
+
+        <div class="section-heading ellipsis" id="ellipsis">
+            <div class="section-icon">🌉</div>
+            <h2>2. Ellipsis <span style="font-size:0.9rem;color:#4a5568;">(การละคำ)</span></h2>
+        </div>
+
+        <div class="card ellipsis-card">
+            <h3>🌉 What Is Ellipsis?</h3>
+            <p>Ellipsis is when we <strong>leave out words</strong> because the meaning is already clear. It makes your English sound <strong>smooth, natural, and native-like</strong>. The missing words are like an invisible bridge — the listener's mind fills them in automatically.</p>
+            <p><strong>Examples:</strong></p>
+            <ul>
+                <li><em>[Do you] Want some coffee?</em></li>
+                <li><em>[That] Sounds lovely!</em></li>
+                <li><em>We started watching the first episode but [we] had to turn it off.</em></li>
+            </ul>
+        </div>
+
+        <div class="card ellipsis-card">
+            <h3>📋 Where You Can Use Ellipsis</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Situation</th>
+                            <th>What You Can Omit</th>
+                            <th>Example</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="highlight-cell">After <em>and, but, or</em></td>
+                            <td>Repeated subject (and <em>be</em> if present)</td>
+                            <td><em>We had a late dinner and [we] went to bed.</em><br><em>Clare is working a lot and [she's] getting up really early.</em></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-cell">After <em>to</em> (infinitive)</td>
+                            <td>Full verb phrase</td>
+                            <td><em>A: Have you tried that new restaurant? B: No, I wanted to [try it].</em></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-cell">After auxiliaries / modals</td>
+                            <td>Verb phrase</td>
+                            <td><em>I hadn't noticed it, but my son had [noticed it].</em></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-cell">Informal speech</td>
+                            <td>Subject pronoun</td>
+                            <td><em>[It] Sounds familiar! [I] Hope you can come.</em></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-cell">Informal questions</td>
+                            <td>Subject + auxiliary</td>
+                            <td><em>[Do you] Want some coffee? [Have you] Got a lot of homework?</em></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-cell">Informal questions</td>
+                            <td>Auxiliary only</td>
+                            <td><em>[Are] You going to Gina's party? [Have] You got a minute?</em></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="callout warning">
+            <strong>🚫 The Big Don't:</strong> Ellipsis does <strong>NOT</strong> work after linkers like <em>before, after, because, when, while</em> (time/reason words).<br>
+            <span class="incorrect-ex">❌ We watch TV after have dinner.</span><br>
+            <span class="correct-ex">✅ We watch TV after we have dinner.</span><br><br>
+            <strong>Also:</strong> Omitting the auxiliary doesn't work with <em>I</em> or <em>it</em>.<br>
+            <span class="incorrect-ex">❌ I given you an idea?</span><br>
+            <span class="correct-ex">✅ Have I given you an idea?</span>
+        </div>
+
+        <div class="callout info">
+            <strong>🇹🇭 Note for Thai Speakers:</strong> Thai also drops pronouns and known information naturally (ภาษาไทยก็ละคำได้เหมือนกัน). The good news is this concept will feel familiar! Just remember the specific English rules — especially that you <strong>can't</strong> drop words after <em>after, before, because, when, while.</em>
+        </div>
+
+        <div class="card ellipsis-card">
+            <h3>🌍 Real-World Applications</h3>
+            <ul>
+                <li><strong>Texting & chatting:</strong> "Seen the new Marvel movie?" (="Have you seen…")</li>
+                <li><strong>Speaking naturally:</strong> "I don't play the guitar, but my sister does."</li>
+                <li><strong>Writing dialogues in stories:</strong> ellipsis makes characters sound real.</li>
+            </ul>
+        </div>
+
+        <!-- ============ SECTION 3: EMPHASIS ============ -->
+        <div class="section-divider"><span>◆</span></div>
+
+        <div class="section-heading emphasis" id="emphasis">
+            <div class="section-icon">🔦</div>
+            <h2>3. Emphasis <span style="font-size:0.9rem;color:#1a5c44;">(การเน้นย้ำความ)</span></h2>
+        </div>
+
+        <div class="card emphasis-card">
+            <h3>🔦 The Spotlight Effect</h3>
+            <p>Sometimes you want to <strong>shout</strong> certain information, correct a misunderstanding, or sound dramatic. These three tools are your secret weapons:</p>
+            <p>
+                <span class="tag tag-emerald">Cleft Sentences</span>
+                <span class="tag tag-emerald">Inversion</span>
+                <span class="tag tag-emerald">Emphatic Auxiliaries</span>
+            </p>
+        </div>
+
+        <div class="card emphasis-card">
+            <h3>✂️ A. Cleft Sentences — Changing the Focus</h3>
+            <p>You take a normal sentence and <strong>break it into two parts</strong> to highlight something specific.</p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Type</th>
+                            <th>Pattern</th>
+                            <th>Example</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="highlight-cell">"It" cleft</td>
+                            <td><strong>It + be + [emphasised part] + that/who + rest</strong></td>
+                            <td><em>It was <strong>you</strong> who invited me to the party yesterday.</em> (ไม่ใช่คนอื่น)<br><em>It was <strong>yesterday</strong> that you invited me.</em> (ไม่ใช่วันอื่น)</td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-cell">"What" cleft</td>
+                            <td><strong>What + clause + is/was + emphasised idea</strong></td>
+                            <td><em>What I like best about going to the cinema <strong>is</strong> talking about the film afterwards.</em><br><em>What drives me up the wall <strong>is</strong> people talking during the film.</em></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>🔹 Can also begin with <em>where, why, who, how:</em> <em>How the kids did this is still unclear to me.</em></p>
+        </div>
+
+        <div class="card emphasis-card">
+            <h3>🔄 B. Inversion with Negative Adverbials (Formal & Persuasive)</h3>
+            <p><strong>Rule:</strong> Put a negative adverbial at the front, then <strong>swap the subject and auxiliary verb</strong>. If there's no auxiliary, add <em>do/does/did</em>.</p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Normal Sentence</th>
+                            <th>Inverted (Emphatic)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>I have never seen such a beautiful sunset.</td>
+                            <td><strong>Never have I seen</strong> such a beautiful sunset.</td>
+                        </tr>
+                        <tr>
+                            <td>She not only sings but also dances.</td>
+                            <td><strong>Not only does she sing</strong>, but she also dances.</td>
+                        </tr>
+                        <tr>
+                            <td>I didn't realise it was so late.</td>
+                            <td><strong>Little did I realise</strong> it was so late.</td>
+                        </tr>
+                        <tr>
+                            <td>The concert had no sooner started than it ended.</td>
+                            <td><strong>No sooner had the concert started</strong> than it ended.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="card emphasis-card">
+            <h3>💪 C. Emphatic Auxiliaries (do/does/did)</h3>
+            <p>In <strong>positive sentences</strong>, we add <em>do/does/did</em> before the main verb to <strong>strongly contradict or confirm</strong>. Stress it when speaking!</p>
+            <ul>
+                <li><em>A: You don't like broccoli, do you? B: I <strong>do</strong> like broccoli!</em> (You thought wrong!)</li>
+                <li><em>A: I know you weren't keen on the exhibition. B: I <strong>did</strong> like some of it.</em></li>
+                <li><em>That <strong>does</strong> make sense, actually.</em></li>
+            </ul>
+            <p><strong>Formal commands:</strong> <em>Do sit down, please. Do be quiet!</em></p>
+        </div>
+
+        <div class="callout tip">
+            <strong>🇹🇭 Note for Thai Speakers:</strong> Thai often uses words like "นี่แหละ", "นั่นเอง", "เลย" or word stress for emphasis, but English uses these special sentence structures. Practice them — they'll <strong>instantly raise your writing score.</strong>
+        </div>
+
+        <div class="card emphasis-card">
+            <h3>🌍 Real-World Applications</h3>
+            <ul>
+                <li><strong>Persuasive essays:</strong> "Not only does recycling save energy, but it also reduces pollution."</li>
+                <li><strong>Storytelling:</strong> "What surprised me most was his kindness."</li>
+                <li><strong>Arguing/Defending:</strong> "I did finish my homework! I left it on the table."</li>
+                <li><strong>Formal presentations:</strong> "Rarely have we seen such innovation in technology."</li>
+            </ul>
+        </div>
+
+    </div><!-- /main-container -->
+
+    <!-- ============ QUIZ SECTION ============ -->
+    <div class="main-container" id="quizSection">
+        <div class="quiz-section">
+            <h2>📝 Grammar Quiz: 15 MCQs</h2>
+            <p style="text-align:center;color:#555;">Test your understanding — <strong>10 minutes</strong> • 15 questions • 3 topics</p>
+
+            <!-- Name Input -->
+            <div class="name-input-row">
+                <label for="studentName"><strong>Your Name:</strong></label>
+                <input type="text" id="studentName" placeholder="Enter your name for the report..." maxlength="50">
+            </div>
+
+            <!-- Timer & Progress -->
+            <div class="quiz-timer-row">
+                <div class="timer-display" id="timerDisplay">10:00</div>
+                <div class="quiz-progress" id="quizProgress">Question 0 / 15</div>
+            </div>
+
+            <!-- Questions will be injected by JS -->
+            <div id="questionsContainer"></div>
+
+            <!-- Buttons -->
+            <div class="btn-row">
+                <button class="btn btn-primary" id="submitQuizBtn" onclick="submitQuiz()">✅ Submit Quiz</button>
+                <button class="btn btn-reset" onclick="resetQuiz()">🔄 Reset All</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ RESULTS MODAL ============ -->
+    <div class="modal-overlay" id="resultsModalOverlay">
+        <div class="modal" id="resultsModal">
+            <h2>📊 Your Grading Report</h2>
+            <div class="star-rating" id="starRating"></div>
+            <div class="score-big" id="scoreBig"></div>
+            <p style="color:#555;" id="scoreLabel"></p>
+            <table class="score-breakdown" id="scoreBreakdownTable"></table>
+            <p style="font-size:0.9rem;color:#777;margin-top:10px;" id="recommendationText"></p>
+            <div class="btn-row">
+                <button class="btn btn-download" onclick="downloadWordReport()">📥 Download Word Report</button>
+                <button class="btn btn-reset" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>📘 C1 Advanced English Grammar • Contrast, Ellipsis & Emphasis • Designed for Grade 8 Bilingual Students</p>
+        <p style="font-size:0.8rem;opacity:0.7;">© 2026 Grammar Mastery Study Pack | Times New Roman Academic Edition</p>
+    </footer>
+
+    <script>
+        // ──────────────────────────────────────
+        // READING PROGRESS BAR
+        // ──────────────────────────────────────
+        const readingBar = document.getElementById('readingProgressBar');
+        const readingContent = document.getElementById('readingContent');
+
+        function updateReadingProgress() {
+            if (!readingContent) return;
+            const rect = readingContent.getBoundingClientRect();
+            const contentHeight = rect.height;
+            const contentTop = rect.top;
+            const windowHeight = window.innerHeight;
+            const scrolledPast = Math.max(0, -contentTop);
+            const totalScrollable = contentHeight - windowHeight;
+            let progress = 0;
+            if (totalScrollable > 0) {
+                progress = Math.min(100, (scrolledPast / totalScrollable) * 100);
+            }
+            if (contentTop > windowHeight) progress = 0;
+            if (rect.bottom < 0) progress = 100;
+            readingBar.style.width = progress + '%';
+        }
+        window.addEventListener('scroll', updateReadingProgress, { passive: true });
+        window.addEventListener('resize', updateReadingProgress);
+
+        // ──────────────────────────────────────
+        // QUIZ DATA — 15 MCQs
+        // ──────────────────────────────────────
+        const quizQuestions = [
+            // CONTRAST (Q1–5)
+            {
+                topic: 'Contrasting Ideas',
+                q: 'After "in spite of," we use:',
+                options: ['a) subject + verb (a full clause)', 'b) a noun, gerund (-ing), or "the fact that"',
+                    'c) only a past tense verb', 'd) only a pronoun'
+                ],
+                answer: 1
+            }, {
+                topic: 'Contrasting Ideas',
+                q: 'Which sentence contains a grammatical error?',
+                options: ['a) Despite the rain, we went hiking.', 'b) Although it rained, we went hiking.',
+                    'c) Although it rained, but we went hiking.', 'd) We went hiking despite the rain.'
+                ],
+                answer: 2
+            }, {
+                topic: 'Contrasting Ideas',
+                q: '"Even if" is closest in meaning to:',
+                options: ['a) despite', 'b) whether or not', 'c) whereas', 'd) much as'],
+                answer: 1
+            }, {
+                topic: 'Contrasting Ideas',
+                q: 'Which linker is the most formal?',
+                options: ['a) though', 'b) even though', 'c) much as', 'd) while'],
+                answer: 2
+            }, {
+                topic: 'Contrasting Ideas',
+                q: 'Complete: "______ Ivan is very sociable, his brother is more reserved."',
+                options: ['a) Despite', 'b) In spite of', 'c) Whereas', 'd) Even if'],
+                answer: 2
+            },
+            // ELLIPSIS (Q6–10)
+            {
+                topic: 'Ellipsis',
+                q: 'Which sentence uses ellipsis correctly after a linker?',
+                options: ['a) We watch TV after have dinner.', 'b) We had dinner and we went to bed.',
+                    'c) She\'s tired but she\'s happy.', 'd) We had dinner and went to bed.'
+                ],
+                answer: 3
+            }, {
+                topic: 'Ellipsis',
+                q: 'Ellipsis is NOT possible after which word?',
+                options: ['a) and', 'b) but', 'c) because', 'd) or'],
+                answer: 2
+            }, {
+                topic: 'Ellipsis',
+                q: '"[Do you] Want some coffee?" demonstrates:',
+                options: ['a) omitting the auxiliary only', 'b) omitting both subject and auxiliary',
+                    'c) omitting only the subject pronoun', 'd) ellipsis after "to"'
+                ],
+                answer: 1
+            }, {
+                topic: 'Ellipsis',
+                q: 'Which sentence is INCORRECT?',
+                options: ['a) Sounds great!', 'b) Have you got a minute?', 'c) I given you an idea?',
+                    'd) You going?'
+                ],
+                answer: 2
+            }, {
+                topic: 'Ellipsis',
+                q: 'After "to" in ellipsis, we avoid repeating:',
+                options: ['a) the subject', 'b) the auxiliary verb', 'c) the full verb phrase', 'd) the object only'],
+                answer: 2
+            },
+            // EMPHASIS (Q11–15)
+            {
+                topic: 'Emphasis',
+                q: '"It was you who invited me" is an example of:',
+                options: ['a) a what-cleft sentence', 'b) an it-cleft sentence', 'c) inversion',
+                    'd) an emphatic auxiliary'
+                ],
+                answer: 1
+            }, {
+                topic: 'Emphasis',
+                q: '"Never have I read such an original story" uses:',
+                options: ['a) a cleft sentence', 'b) ellipsis', 'c) inversion with a negative adverbial',
+                    'd) the passive voice'
+                ],
+                answer: 2
+            }, {
+                topic: 'Emphasis',
+                q: '"I did like some of it" uses the emphatic auxiliary to:',
+                options: ['a) ask a question', 'b) contradict a belief or assumption', 'c) show future time',
+                    'd) compare two ideas'
+                ],
+                answer: 1
+            }, {
+                topic: 'Emphasis',
+                q: '"What drives me crazy is people talking during the film" is:',
+                options: ['a) an it-cleft sentence', 'b) a what-cleft sentence', 'c) an inversion',
+                    'd) an example of ellipsis'
+                ],
+                answer: 1
+            }, {
+                topic: 'Emphasis',
+                q: '"Do sit down, please" is an example of:',
+                options: ['a) a polite question', 'b) ellipsis in informal speech', 'c) an emphatic command',
+                    'd) a contrast linker'
+                ],
+                answer: 2
+            }
+        ];
+
+        // ──────────────────────────────────────
+        // BUILD QUIZ HTML
+        // ──────────────────────────────────────
+        const questionsContainer = document.getElementById('questionsContainer');
+        let userAnswers = new Array(15).fill(null);
+        let quizSubmitted = false;
+        let timerInterval;
+        let timeRemaining = 600; // 10 minutes in seconds
+        let timerRunning = false;
+
+        function buildQuizHTML() {
+            let html = '';
+            quizQuestions.forEach((q, index) => {
+                html += `
+                <div class="question-block" id="qBlock${index}">
+                    <span class="q-num">Q${index + 1}.</span>
+                    <span class="q-text">${q.q}</span>
+                    <span style="font-size:0.78rem;color:#888;margin-left:6px;">[${q.topic}]</span>
+                    ${q.options.map((opt, oi) => `
+                        <label>
+                            <input type="radio" name="q${index}" value="${oi}" onchange="selectAnswer(${index}, ${oi})">
+                            <span>${opt}</span>
+                        </label>
+                    `).join('')}
+                </div>`;
+            });
+            questionsContainer.innerHTML = html;
+            updateQuizProgress();
+        }
+
+        function selectAnswer(qIndex, optionIndex) {
+            if (quizSubmitted) return;
+            userAnswers[qIndex] = optionIndex;
+            updateQuizProgress();
+            // Start timer on first selection
+            if (!timerRunning) {
+                startTimer();
+            }
+        }
+
+        function updateQuizProgress() {
+            const answered = userAnswers.filter(a => a !== null).length;
+            document.getElementById('quizProgress').textContent = `Question ${answered} / 15 answered`;
+        }
+
+        // ──────────────────────────────────────
+        // TIMER
+        // ──────────────────────────────────────
+        function startTimer() {
+            if (timerRunning) return;
+            timerRunning = true;
+            timerInterval = setInterval(() => {
+                timeRemaining--;
+                updateTimerDisplay();
+                if (timeRemaining <= 0) {
+                    clearInterval(timerInterval);
+                    timerRunning = false;
+                    submitQuiz(true);
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const mins = Math.floor(timeRemaining / 60);
+            const secs = timeRemaining % 60;
+            const display = document.getElementById('timerDisplay');
+            display.textContent = `${mins}:${secs.toString().padStart(2, '0')}`;
+            if (timeRemaining <= 60) {
+                display.classList.add('warning');
+            } else {
+                display.classList.remove('warning');
+            }
+        }
+
+        function stopTimer() {
+            clearInterval(timerInterval);
+            timerRunning = false;
+        }
+
+        // ──────────────────────────────────────
+        // SUBMIT QUIZ
+        // ──────────────────────────────────────
+        function submitQuiz(timeUp = false) {
+            if (quizSubmitted) return;
+            quizSubmitted = true;
+            stopTimer();
+            if (timeUp) {
+                alert('⏰ Time is up! Your quiz has been submitted automatically.');
+            }
+
+            // Calculate score
+            let correctCount = 0;
+            let topicScores = { 'Contrasting Ideas': { correct: 0, total: 5 }, 'Ellipsis': { correct: 0, total: 5 },
+                'Emphasis': { correct: 0, total: 5 } };
+            const detailedResults = [];
+
+            quizQuestions.forEach((q, index) => {
+                const userAns = userAnswers[index];
+                const isCorrect = (userAns === q.answer);
+                if (isCorrect) {
+                    correctCount++;
+                    topicScores[q.topic].correct++;
+                }
+                detailedResults.push({
+                    qNum: index + 1,
+                    topic: q.topic,
+                    question: q.q,
+                    userAnswer: userAns !== null ? q.options[userAns] : '(No answer)',
+                    correctAnswer: q.options[q.answer],
+                    isCorrect: isCorrect
+                });
+            });
+
+            // Highlight correct/incorrect
+            quizQuestions.forEach((q, index) => {
+                const block = document.getElementById('qBlock' + index);
+                if (!block) return;
+                const userAns = userAnswers[index];
+                if (userAns === q.answer) {
+                    block.style.borderLeft = '4px solid #2d8a6e';
+                    block.style.background = '#f5fdf9';
+                } else {
+                    block.style.borderLeft = '4px solid #dc3c3c';
+                    block.style.background = '#fff5f5';
+                }
+                // Disable all radios
+                const radios = block.querySelectorAll('input[type="radio"]');
+                radios.forEach(r => r.disabled = true);
+            });
+
+            // Show modal
+            showResultsModal(correctCount, topicScores, detailedResults);
+
+            // Store for download
+            window._quizResults = {
+                studentName: document.getElementById('studentName').value.trim() || 'Student',
+                score: correctCount,
+                total: 15,
+                percentage: Math.round((correctCount / 15) * 100),
+                topicScores: topicScores,
+                detailedResults: detailedResults,
+                timeTaken: 600 - timeRemaining
+            };
+        }
+
+        function showResultsModal(correctCount, topicScores, detailedResults) {
+            const overlay = document.getElementById('resultsModalOverlay');
+            const scoreBig = document.getElementById('scoreBig');
+            const scoreLabel = document.getElementById('scoreLabel');
+            const starRating = document.getElementById('starRating');
+            const breakdownTable = document.getElementById('scoreBreakdownTable');
+            const recommendationText = document.getElementById('recommendationText');
+
+            const percentage = Math.round((correctCount / 15) * 100);
+            scoreBig.textContent = `${correctCount} / 15`;
+            scoreLabel.textContent = `${percentage}% — ${percentage >= 80 ? 'Excellent!' : percentage >= 60 ? 'Good effort!' : 'Keep practicing!'}`;
+
+            // Stars
+            let stars = '';
+            if (percentage >= 90) stars = '⭐⭐⭐⭐⭐';
+            else if (percentage >= 75) stars = '⭐⭐⭐⭐';
+            else if (percentage >= 60) stars = '⭐⭐⭐';
+            else if (percentage >= 40) stars = '⭐⭐';
+            else stars = '⭐';
+            starRating.textContent = stars;
+
+            // Breakdown table
+            let tableHTML = `<tr><th>Topic</th><th>Score</th><th>Performance</th></tr>`;
+            for (const [topic, data] of Object.entries(topicScores)) {
+                const pct = Math.round((data.correct / data.total) * 100);
+                const emoji = pct >= 80 ? '🟢' : pct >= 60 ? '🟡' : '🔴';
+                tableHTML +=
+                    `<tr><td>${topic}</td><td>${data.correct}/${data.total}</td><td>${emoji} ${pct}%</td></tr>`;
+            }
+            breakdownTable.innerHTML = tableHTML;
+
+            // Recommendation
+            if (percentage >= 80) {
+                recommendationText.textContent =
+                    '🌟 Outstanding! You have a strong grasp of advanced grammar. Keep using these structures in your writing and speaking.';
+            } else if (percentage >= 60) {
+                recommendationText.textContent =
+                    '👍 Good work! Review the sections where you missed questions and try the examples again.';
+            } else {
+                recommendationText.textContent =
+                    '📚 Keep studying! Re-read the grammar notes above and focus on the patterns in each table. Practice makes perfect.';
+            }
+
+            overlay.classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('resultsModalOverlay').classList.remove('active');
+        }
+
+        function resetQuiz() {
+            stopTimer();
+            timeRemaining = 600;
+            quizSubmitted = false;
+            userAnswers = new Array(15).fill(null);
+            timerRunning = false;
+            document.getElementById('timerDisplay').textContent = '10:00';
+            document.getElementById('timerDisplay').classList.remove('warning');
+            document.getElementById('quizProgress').textContent = 'Question 0 / 15 answered';
+            buildQuizHTML();
+            window._quizResults = null;
+            closeModal();
+        }
+
+        // ──────────────────────────────────────
+        // DOWNLOAD WORD REPORT
+        // ──────────────────────────────────────
+        function downloadWordReport() {
+            if (!window._quizResults) {
+                alert('Please submit the quiz first to generate a report.');
+                return;
+            }
+            const r = window._quizResults;
+            const now = new Date();
+            const dateStr = now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+            const timeStr = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+            const minsTaken = Math.floor(r.timeTaken / 60);
+            const secsTaken = r.timeTaken % 60;
+
+            let topicRows = '';
+            for (const [topic, data] of Object.entries(r.topicScores)) {
+                const pct = Math.round((data.correct / data.total) * 100);
+                topicRows +=
+                    `<tr><td>${topic}</td><td>${data.correct}/${data.total}</td><td>${pct}%</td></tr>`;
+            }
+
+            let detailRows = '';
+            r.detailedResults.forEach(d => {
+                const icon = d.isCorrect ? '✅' : '❌';
+                detailRows +=
+                    `<tr><td>${d.qNum}</td><td>${d.topic}</td><td>${d.question}</td><td>${icon} ${d.userAnswer}</td><td>${d.correctAnswer}</td></tr>`;
+            });
+
+            const wordHTML = `
+        <html xmlns:o="urn:schemas-microsoft-com:office:office"
+              xmlns:w="urn:schemas-microsoft-com:office:word"
+              xmlns="http://www.w3.org/TR/REC-html40">
+        <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <style>
+            body { font-family: 'Times New Roman', Times, serif; color: #1a1a1a; line-height: 1.6; padding: 30px; }
+            h1 { color: #0a1628; border-bottom: 3px solid #c9a84c; padding-bottom: 8px; }
+            h2 { color: #0a1628; margin-top: 20px; }
+            table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+            th, td { border: 1px solid #888; padding: 8px 10px; text-align: left; font-size: 11pt; }
+            th { background: #0a1628; color: #e0c97f; }
+            .score-big { font-size: 24pt; font-weight: bold; color: #2d8a6e; }
+            .footer-note { font-size: 9pt; color: #777; margin-top: 24px; border-top: 1px solid #ccc; padding-top: 10px; }
+</style>
+</head>
+<body>
+    <h1>📘 C1 Grammar Grading Report</h1>
+    <p><strong>Student Name:</strong> ${r.studentName}</p>
+    <p><strong>Date:</strong> ${dateStr} at ${timeStr}</p>
+    <p><strong>Time Taken:</strong> ${minsTaken} min ${secsTaken} sec</p>
+
+    <h2>Overall Score</h2>
+    <p class="score-big">${r.score} / ${r.total} (${r.percentage}%)</p>
+
+    <h2>Topic Breakdown</h2>
+    <table>
+        <tr><th>Topic</th><th>Score</th><th>Percentage</th></tr>
+        ${topicRows}
+    </table>
+
+    <h2>Detailed Question Analysis</h2>
+    <table>
+        <tr><th>#</th><th>Topic</th><th>Question</th><th>Your Answer</th><th>Correct Answer</th></tr>
+        ${detailRows}
+    </table>
+
+    <p class="footer-note">
+        Generated by C1 Grammar Mastery Study Pack • Contrast, Ellipsis & Emphasis • Times New Roman Academic Edition<br>
+        This report reflects the student's performance on a 15-question multiple-choice quiz covering advanced English grammar topics.
+    </p>
+</body>
+</html>`;
+
+const blob = new Blob(['\ufeff' + wordHTML], { type: 'application/msword' });
+const url = URL.createObjectURL(blob);
+const a = document.createElement('a');
+a.href = url;
+a.download = `Grammar_Report_${r.studentName.replace(/\s+/g, '_')}.doc`;
+document.body.appendChild(a);
+a.click();
+document.body.removeChild(a);
+URL.revokeObjectURL(url);
+}
+
+// ──────────────────────────────────────
+// INITIALISE
+// ──────────────────────────────────────
+buildQuizHTML();
+updateTimerDisplay();
+updateReadingProgress();
+
+// Close modal on overlay click
+document.getElementById('resultsModalOverlay').addEventListener('click', function(e) {
+if (e.target === this) closeModal();
+});
+
+// Keyboard shortcut: Enter to submit (when focused in quiz area)
+document.addEventListener('keydown', function(e) {
+if (e.key === 'Enter' && e.ctrlKey && !quizSubmitted) {
+e.preventDefault();
+submitQuiz();
+}
+});
+
+console.log('📘 C1 Grammar Mastery Study Pack loaded successfully.');
+console.log('⚖️ Contrast | 🌉 Ellipsis | 🔦 Emphasis');
+console.log('📝 15 MCQs ready • ⏱️ 10-minute timer • 📥 Word report download enabled');
+</script>
+</body>
+</html>
